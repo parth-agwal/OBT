@@ -1,7 +1,7 @@
 import React from 'react';
-import '../App.css'; 
-import Navbar from '../Components/Navbar';
-import Footer from '../Components/Footer';
+import '../App.css'; // Correct path to App.css from src
+import Navbar from '../Component/Navbar';
+import Footer from '../Component/Footer';
 
 
 

@@ -1,0 +1,61 @@
+/* Sidebar wrapper */
+.sidenav {
+  width: 220px;
+  background-color: #0f172a;
+  color: white;
+  min-height: calc(100vh - 100px); /* Adjust for header/footer */
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* List reset */
+.sidenav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Button-like links */
+.sidenav li {
+  margin: 10px 15px;
+}
+
+.sidenav a {
+  display: block;
+  background-color: #1e293b;
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.sidenav a:hover {
+  background-color: #3b82f6;
+  color: white;
+}
+
+/* Active button */
+.sidenav a.active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+/* Logout button style */
+.sidenav .logout-btn {
+  margin: 20px 15px;
+  background-color: transparent;
+  border: 1px solid red;
+  color: red;
+  padding: 10px 15px;
+  text-align: center;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.sidenav .logout-btn:hover {
+  background-color: red;
+  color: white;
+}

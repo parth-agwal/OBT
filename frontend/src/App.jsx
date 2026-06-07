@@ -1,17 +1,18 @@
 
 import './App.css'
 import Home from './Pages/Home'
-import Navbar from './Components/Navbar'
+import Navbar from './Component/Navbar'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 
 import Features from './Pages/Features'
-import Footer from './Components/Footer'
+import Footer from './Component/Footer'
+// import Navbar from './Component/Navbar'
 import Aboutus from './Pages/Aboutus'
 import Contact from './Pages/Contact'
 import Login from './Pages/Login'
-import Register from "./Pages/Register";
-import Student from './Pages/Student'
-
+import Register from './Pages/Register'
+import ErrorBoundary from "./Component/ErrorBoundary.jsx"
+import Dashboard from './Admin/Dashboard.jsx'
 
 
 
@@ -22,6 +23,7 @@ function App() {
     <>
     <BrowserRouter>
     <Navbar/>
+    <ErrorBoundary>
     <Routes>
       {/* <Features/> */}
        <Route path="/" element={<Home/>}/>
@@ -29,10 +31,13 @@ function App() {
        <Route path="/aboutus" element={<Aboutus/>}/>
        <Route path="/contact" element={<Contact/>}/>
        <Route path="/login" element={<Login/>}/>
-       <Route path="/student" element={< Student />}/>
-       {/* <Route path="/register" element={<Register/>}/> */}
-   
+       <Route path="/register" element={<Register/>}/>
+       <Route path="/dashboard" element={<Dashboard/>}/>
+       
+
+      
       </Routes>
+      </ErrorBoundary>
       <Footer/>
       </BrowserRouter>
      
